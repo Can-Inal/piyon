@@ -1,0 +1,11 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+
+# Generated files
+compile_commands.json
+CMakeUserPresets.json
+
+# Cache
+.cache/

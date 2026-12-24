@@ -1,0 +1,5 @@
+if(MSVC)
+    target_compile_options(piyon_core PRIVATE /W4)
+else()
+    target_compile_options(piyon_core PRIVATE -Wall -Wextra -Wpedantic)
+endif()
