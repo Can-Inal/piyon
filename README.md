@@ -1,6 +1,6 @@
 # Piyon
 
-Piyon is a chess engine implemented in c++23 to explore chess engine programming and high-performance computing.
+Piyon is a chess engine implemented in C++23 to explore programming and high-performance computing.
 
 The name Piyon means "pawn" in Turkish.
 
